@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <title>A drawn picture standing in for a screenshot</title>
+  <rect width="640" height="400" fill="#f6f3ee"/>
+  <rect x="0" y="0" width="640" height="40" fill="#e7e1d8"/>
+  <circle cx="22" cy="20" r="6" fill="#f87171"/><circle cx="42" cy="20" r="6" fill="#fbbf24"/><circle cx="62" cy="20" r="6" fill="#34d399"/>
+  <rect x="150" y="60" width="340" height="290" rx="14" fill="#fff" stroke="#d8d2c8"/><g fill="#1f2a37"><rect x="180" y="88" width="90" height="10" rx="5"/><rect x="180" y="158" width="70" height="10" rx="5"/><rect x="180" y="238" width="80" height="10" rx="5"/></g><rect x="180" y="106" width="280" height="34" rx="6" fill="#fff" stroke="#9ca3af" stroke-width="2"/><rect x="180" y="176" width="280" height="34" rx="6" fill="#fff" stroke="#b91c1c" stroke-width="3"/><rect x="180" y="216" width="170" height="8" rx="4" fill="#b91c1c"/><rect x="180" y="256" width="280" height="50" rx="6" fill="#fff" stroke="#9ca3af" stroke-width="2"/><rect x="180" y="318" width="96" height="22" rx="11" fill="#0f766e"/>
+</svg>
